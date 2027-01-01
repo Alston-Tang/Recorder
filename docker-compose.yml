@@ -3,6 +3,7 @@ services:
   recorder:
     image: bililive/recorder:2.17.3
     container_name: recorder
+    user: "1000:1000"
     volumes:
       - /mnt/storage/records:/rec
     environment:
